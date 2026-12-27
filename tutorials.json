@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 1,
+  "tutorials": [
+    {
+      "id": "getting-started",
+      "order": 1,
+      "category": "getting-started",
+      "level": "beginner",
+      "status": "planned",
+      "youtubeVideoId": null,
+      "targetDurationMinutes": 3,
+      "durationSeconds": null,
+      "spokenLanguage": null,
+      "fr": {
+        "title": "Bien démarrer sur ToonMotion",
+        "description": "Découvre le Studio, le fonctionnement des crédits et les étapes de création d'une première vidéo."
+      },
+      "en": {
+        "title": "Getting started with ToonMotion",
+        "description": "Explore the Studio, how credits work, and the steps to create your first video."
+      }
+    },
+    {
+      "id": "character-sheet",
+      "order": 2,
+      "category": "characters",
+      "level": "beginner",
+      "status": "planned",
+      "youtubeVideoId": null,
+      "targetDurationMinutes": 5,
+      "durationSeconds": null,
+      "spokenLanguage": null,
+      "fr": {
+        "title": "Créer une Character Sheet",
+        "description": "Prépare des références cohérentes pour conserver l'identité visuelle et la tenue de tes personnages."
+      },
+      "en": {
+        "title": "Create a character sheet",
+        "description": "Prepare consistent references to maintain your characters' appearance and outfits."
+      }
+    },
+    {
+      "id": "image-to-video",
+      "order": 3,
+      "category": "animation",
+      "level": "beginner",
+      "status": "planned",
+      "youtubeVideoId": null,
+      "targetDurationMinutes": 4,
+      "durationSeconds": null,
+      "spokenLanguage": null,
+      "fr": {
+        "title": "Animer une image",
+        "description": "Choisis une image de départ, rédige un prompt de mouvement et adapte les paramètres au moteur."
+      },
+      "en": {
+        "title": "Animate an image",
+        "description": "Choose a starting image, write a motion prompt, and adapt settings to the model."
+      }
+    },
+    {
+      "id": "text-and-assets-to-video",
+      "order": 4,
+      "category": "animation",
+      "level": "beginner",
+      "status": "planned",
+      "youtubeVideoId": null,
+      "targetDurationMinutes": 5,
+      "durationSeconds": null,
+      "spokenLanguage": null,
+      "fr": {
+        "title": "Text to Video et Assets to Video",
+        "description": "Comprends la différence entre les modes et quand utiliser des références visuelles."
+      },
+      "en": {
+        "title": "Text to Video and Assets to Video",
+        "description": "Understand the modes and when to use visual references."
+      }
+    },
+    {
+      "id": "markdown-frameworks",
+      "order": 5,
+      "category": "frameworks",
+      "level": "intermediate",
+      "status": "planned",
+      "youtubeVideoId": null,
+      "targetDurationMinutes": 5,
+      "durationSeconds": null,
+      "spokenLanguage": null,
+      "fr": {
+        "title": "Utiliser les frameworks Markdown avec ChatGPT",
+        "description": "Télécharge un framework, personnalise-le avec un assistant textuel puis récupère le prompt de génération adapté à ta scène."
+      },
+      "en": {
+        "title": "Use Markdown frameworks with ChatGPT",
+        "description": "Download a framework, customize it with a text assistant, and obtain a generation prompt tailored to your scene."
+      }
+    },
+    {
+      "id": "multishot",
+      "order": 6,
+      "category": "frameworks",
+      "level": "advanced",
+      "status": "planned",
+      "youtubeVideoId": null,
+      "targetDurationMinutes": 8,
+      "durationSeconds": null,
+      "spokenLanguage": null,
+      "fr": {
+        "title": "Créer une scène multishot cinématographique",
+        "description": "Structure les plans, les raccords, les mouvements de caméra et les dialogues pour une scène cohérente."
+      },
+      "en": {
+        "title": "Create a cinematic multishot scene",
+        "description": "Structure shots, continuity, camera movement and dialogue for a coherent scene."
+      }
+    },
+    {
+      "id": "model-selection",
+      "order": 7,
+      "category": "animation",
+      "level": "beginner",
+      "status": "planned",
+      "youtubeVideoId": null,
+      "targetDurationMinutes": 5,
+      "durationSeconds": null,
+      "spokenLanguage": null,
+      "fr": {
+        "title": "Choisir le bon moteur vidéo",
+        "description": "Compare les modes, les capacités et les crédits affichés avant de choisir un moteur adapté au projet."
+      },
+      "en": {
+        "title": "Choose the right video model",
+        "description": "Compare modes, capabilities and displayed credit costs before choosing a model for your project."
+      }
+    },
+    {
+      "id": "animated-series",
+      "order": 8,
+      "category": "production",
+      "level": "intermediate",
+      "status": "planned",
+      "youtubeVideoId": null,
+      "targetDurationMinutes": 10,
+      "durationSeconds": null,
+      "spokenLanguage": null,
+      "fr": {
+        "title": "Créer sa première série animée",
+        "description": "Organise les personnages, décors et scènes pour construire une production suivie."
+      },
+      "en": {
+        "title": "Create your first animated series",
+        "description": "Organize characters, environments and scenes for an ongoing production."
+      }
+    }
+  ]
+}
