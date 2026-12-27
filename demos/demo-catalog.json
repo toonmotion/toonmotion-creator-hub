@@ -1,0 +1,133 @@
+[
+  {
+    "id": "01-animation-3d",
+    "title": "La petite lumière / The Little Light",
+    "engine": "HappyWan",
+    "mode": "Assets to Video (références image)",
+    "durationSeconds": 10,
+    "ratio": "16:9",
+    "resolution": "480p",
+    "estimatedCredits": 130,
+    "status": "awaiting_video_test",
+    "video": null,
+    "promptPath": "01-animation-3d/PROMPT.txt",
+    "frameworkPath": "01-animation-3d/FRAMEWORK.md",
+    "assets": [
+      {
+        "path": "01-animation-3d/ASSETS/01_Noah_Character_Sheet.png",
+        "role": "Noah (19 ans), tenue et lanterne orange",
+        "width": 1672,
+        "height": 941,
+        "sha256": "c6a0d37211a7ae583e18b87ac991d45fc90b822898d036660d71577df3e34535"
+      },
+      {
+        "path": "01-animation-3d/ASSETS/02_Pont_Decor.png",
+        "role": "Pont, lampadaire à gauche, cottage à porte bleue à droite",
+        "width": 1672,
+        "height": 941,
+        "sha256": "d31de99c07c7f8b9ec8c03c24dc38d506bfd8ca6ab764b716a4e4b53ace92da0"
+      }
+    ],
+    "previewImage": "01-animation-3d/ASSETS/02_Pont_Decor.png"
+  },
+  {
+    "id": "02-manga",
+    "title": "Dernier train / Last Train",
+    "engine": "Kling 4.5",
+    "mode": "Texte vers vidéo avec références (Omni si disponible)",
+    "durationSeconds": 10,
+    "ratio": "16:9",
+    "resolution": "480p",
+    "estimatedCredits": 150,
+    "status": "awaiting_video_test",
+    "video": null,
+    "promptPath": "02-manga/PROMPT.txt",
+    "frameworkPath": "02-manga/FRAMEWORK.md",
+    "assets": [
+      {
+        "path": "02-manga/ASSETS/01_Mika_Character_Sheet.png",
+        "role": "Mika, coursière, sac en bandoulière",
+        "width": 1672,
+        "height": 941,
+        "sha256": "90a4ca80d3b22e06d5078457bd05e971b01403344c5bc1ff36cde71fb9eeb7b6"
+      },
+      {
+        "path": "02-manga/ASSETS/02_Quai_Decor.png",
+        "role": "Quai, banc turquoise à gauche, distributeur rouge à droite",
+        "width": 1672,
+        "height": 941,
+        "sha256": "a6a225ac23162369b4523cf93bace5b2eaaedbf88284ce5fc19418b1ddd8a04e"
+      }
+    ],
+    "previewImage": "02-manga/ASSETS/02_Quai_Decor.png"
+  },
+  {
+    "id": "03-combat-comics",
+    "title": "Duel sur les toits / Rooftop Duel",
+    "engine": "Kling 4.5",
+    "mode": "Texte vers vidéo avec références (Omni si disponible)",
+    "durationSeconds": 10,
+    "ratio": "16:9",
+    "resolution": "480p",
+    "estimatedCredits": 150,
+    "status": "awaiting_video_test",
+    "video": null,
+    "promptPath": "03-combat-comics/PROMPT.txt",
+    "frameworkPath": "03-combat-comics/FRAMEWORK.md",
+    "assets": [
+      {
+        "path": "03-combat-comics/ASSETS/01_Azure_Character_Sheet.png",
+        "role": "Azure : héros bleu, visière ambre, cape courte",
+        "width": 1672,
+        "height": 941,
+        "sha256": "f568191edfce5145892c5a5e7d352aa33addee6ded7731bd27bfd763e89521c8"
+      },
+      {
+        "path": "03-combat-comics/ASSETS/02_Ember_Character_Sheet.png",
+        "role": "Ember : rivale bordeaux, cheveux auburn, épaules dorées",
+        "width": 1672,
+        "height": 941,
+        "sha256": "530cf10498d5c2e8b3b45032d68ebb93995f30dbf4cdc2c03b5c901b4f56a741"
+      },
+      {
+        "path": "03-combat-comics/ASSETS/03_Toit_Decor.png",
+        "role": "Toit, ventilation à gauche, château d’eau à droite",
+        "width": 1672,
+        "height": 941,
+        "sha256": "6d1065540844eaeb944d1f97993e09fd53e136f3e0df7e6c599b87a043d40942"
+      }
+    ],
+    "previewImage": "03-combat-comics/ASSETS/03_Toit_Decor.png"
+  },
+  {
+    "id": "04-smartphone",
+    "title": "Le café parfait / Perfect Coffee",
+    "engine": "Muse Video 2",
+    "mode": "Texte vers vidéo avec références image (si disponible)",
+    "durationSeconds": 10,
+    "ratio": "9:16",
+    "resolution": "720p",
+    "estimatedCredits": 210,
+    "status": "awaiting_video_test",
+    "video": null,
+    "promptPath": "04-smartphone/PROMPT.txt",
+    "frameworkPath": "04-smartphone/FRAMEWORK.md",
+    "assets": [
+      {
+        "path": "04-smartphone/ASSETS/01_Leo_Character_Sheet.png",
+        "role": "Léo, créateur fictif, tenue verte et tote noir",
+        "width": 1672,
+        "height": 941,
+        "sha256": "b5d5ed326676fa708129f0c9c3a6a720da1796c4d60ce73d16ea500ad086c621"
+      },
+      {
+        "path": "04-smartphone/ASSETS/02_Cafe_Decor.png",
+        "role": "Café extérieur, gobelet transparent, tabouret turquoise à droite",
+        "width": 1672,
+        "height": 941,
+        "sha256": "ca72db981aca78b16ee1da3913735965d6745e409b408db11cd128cd3836a95e"
+      }
+    ],
+    "previewImage": "04-smartphone/ASSETS/02_Cafe_Decor.png"
+  }
+]
