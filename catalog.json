@@ -1,0 +1,397 @@
+[
+  {
+    "id": "character-sheet",
+    "category": "characters",
+    "fr": {
+      "title": "Fiche personnage : un visage, quatre vues",
+      "description": "Crée une planche de référence pour retrouver le même personnage d’une scène à l’autre.",
+      "prompt": "Crée une planche de référence de **[nom du personnage]**, avec un seul et même personnage : **[âge apparent, silhouette, trois traits distinctifs]**. Style : **[style de la série]**. Tenue exacte : **[pièces, couleurs, chaussures et accessoires]**. Si une image maîtresse est jointe, conserve ses traits, ses proportions, sa coiffure et sa tenue ; ne modifie que **[variante demandée ou « rien »]**.\n\nQuatre vues séparées sur fond neutre : plein pied de face, plein pied de profil, plein pied de dos, portrait en trois quarts. Les trois vues plein pied gardent la même échelle et les mêmes chaussures. Lumière douce identique d’une vue à l’autre, expression neutre. Pas d’autre personnage, de logo ou d’accessoire ajouté.",
+      "file": "fr/01-fiche-personnage.md"
+    },
+    "en": {
+      "title": "Character sheet: one character, four views",
+      "description": "Create a reference sheet to keep the same character consistent across scenes.",
+      "prompt": "Create a reference sheet for **[character name]**, showing one and the same character: **[apparent age, build, three distinctive features]**. Style: **[series style]**. Exact outfit: **[garments, colors, shoes and accessories]**. If a master image is attached, preserve its facial features, proportions, hairstyle and outfit; change only **[requested variation or “nothing”]**.\n\nFour separate views on a neutral background: front full-body, side full-body, back full-body and three-quarter portrait. Keep the three full-body views at the same scale with the same shoes. Consistent soft lighting and neutral expression. No other characters, logos or added accessories.",
+      "file": "en/01-character-sheet.md"
+    },
+    "engineCompatibility": "À valider par mode / Verify by mode"
+  },
+  {
+    "id": "environment-sheet",
+    "category": "environment-props",
+    "fr": {
+      "title": "Fiche décor : un lieu, deux angles qui raccordent",
+      "description": "Crée deux vues du même espace pour pouvoir couper d’un plan à l’autre sans déplacer les éléments du décor.",
+      "prompt": "Conçois **[lieu et époque]** dans le style **[style]**. Trois repères fixes : **[A : repère côté entrée]**, **[B : repère au fond]**, **[C : repère latéral]**. Lumière : **[source, direction, heure]**. Matériaux et couleurs : **[liste courte]**.\n\nVue A : plan large depuis **[position 1]**, avec les repères **[visibles]** clairement identifiables. Vue B : axe depuis **[position 2]**, sur le même espace au même moment. Les portes, fenêtres, enseignes, meubles et sources lumineuses restent à la même place. Si un repère sort du cadre, ne le réinsère pas à un autre endroit. Aucun personnage dans les vues.",
+      "file": "fr/02-fiche-decor.md"
+    },
+    "en": {
+      "title": "Environment sheet: one location, two matching angles",
+      "description": "Create two views of the same space so you can cut between shots without moving its elements.",
+      "prompt": "Design **[location and period]** in **[style]**. Three fixed landmarks: **[A: near entrance]**, **[B: back of space]**, **[C: side landmark]**. Lighting: **[source, direction, time]**. Materials and colors: **[short list]**.\n\nView A: wide shot from **[position 1]**, clearly showing **[visible landmarks]**. View B: shot from **[position 2]**, in the same space at the same moment. Doors, windows, signs, furniture and light sources remain in place. If a landmark falls outside the frame, do not move it elsewhere. No characters in either view.",
+      "file": "en/02-environment-sheet.md"
+    },
+    "engineCompatibility": "À valider par mode / Verify by mode"
+  },
+  {
+    "id": "two-shot-scene",
+    "category": "production-guides",
+    "fr": {
+      "title": "Scène en deux plans : tester un raccord",
+      "description": "Écris un essai court pour vérifier qu’un geste, un regard ou un objet raccorde avant de produire la scène entière.",
+      "prompt": "Durée totale : **[durée autorisée]**. Format : **[ratio]**. Lieu et moment : **[lieu, heure, lumière]**. Personnage : **[référence 1 : identité et tenue]**. Décor ou objet : **[référence 2 : rôle exact, si utile]**. Garde ces identités et positions d’un plan à l’autre.\n\nPlan 1 — **[début → coupe]**, **[cadrage]** : **[action observable]**. À la coupe, **[position de la main, direction du regard ou état de l’objet]**.\nPlan 2 — **[coupe → fin]**, **[autre cadrage, côté cohérent de l’axe]** : commence exactement sur cet état ; **[conséquence observable]**. Coupe franche, pas de transition qui fusionne les deux plans.\n\nDialogue si nécessaire : **[locuteur unique, texte, langue]**. Bruits du lieu et de l’action seulement, si le mode prend en charge l’audio ; pas de musique, de sous-titres ajoutés ni de grille de références à l’écran.",
+      "file": "fr/03-scene-deux-plans.md"
+    },
+    "en": {
+      "title": "Two-shot scene: test a continuity cut",
+      "description": "Write a short test to see whether an action, gaze or object matches across a cut before producing the entire scene.",
+      "prompt": "Total duration: **[supported duration]**. Aspect ratio: **[ratio]**. Location and time: **[place, time, lighting]**. Character: **[reference 1: identity and outfit]**. Location or prop: **[reference 2: exact role, if useful]**. Preserve these identities and positions across shots.\n\nShot 1: **[start to cut]**, **[framing]**: **[observable action]**. At the cut: **[hand position, gaze direction or state of object]**.\n\nShot 2: **[cut to end]**, **[different framing on consistent side of the action axis]**: start in that exact state; **[observable consequence]**. Hard cut; no transition that merges the two shots.\n\nDialogue if needed: **[single speaker, exact line, language]**. Ambient and action sounds only, if audio is supported; no music, added subtitles or visible reference grid.",
+      "file": "en/03-two-shot-scene.md"
+    },
+    "engineCompatibility": "À valider par mode / Verify by mode"
+  },
+  {
+    "id": "prop-sheet",
+    "category": "environment-props",
+    "fr": {
+      "title": "Fiche objet : le même accessoire sous trois angles",
+      "description": "Prépare un objet récurrent sans qu’il change de taille, de couleur ou de forme entre les plans.",
+      "prompt": "Planche de référence de **[objet]**, destiné à **[usage dans l’histoire]**. Forme : **[silhouette et dimensions relatives]**. Matériaux : **[texture et finition]**. Couleurs : **[couleurs exactes]**. Détails distinctifs fixes : **[trois détails]**. Si une image maîtresse est fournie, conserve son design exact.\n\nTrois vues séparées du même objet sur fond uni : face, profil, trois quarts. Montre la totalité de l’objet avec un cadrage et un éclairage cohérents. Ajoute un gros plan séparé de **[détail utile]** uniquement si ce détail est important dans l’action. Aucun personnage, aucune décoration ajoutée, aucune variation de design.",
+      "file": "fr/04-fiche-objet.md"
+    },
+    "en": {
+      "title": "Prop sheet: one object, three angles",
+      "description": "Prepare a recurring prop so that its scale, color and shape stay consistent between shots.",
+      "prompt": "Reference sheet for **[object]**, used for **[story purpose]**. Shape: **[silhouette and relative dimensions]**. Materials: **[texture and finish]**. Colors: **[exact colors]**. Fixed distinctive details: **[three details]**. If a master image is attached, preserve its exact design.\n\nThree separate views of the same prop on a plain background: front, side and three-quarter. Show the entire object with consistent framing and lighting. Add a separate close-up of **[useful detail]** only if it matters to the action. No characters, added decorations or design variations.",
+      "file": "en/04-prop-sheet.md"
+    },
+    "engineCompatibility": "À valider par mode / Verify by mode"
+  },
+  {
+    "id": "smartphone-video",
+    "category": "video-prompts",
+    "fr": {
+      "title": "Vidéo smartphone : une prise naturelle, pas une publicité lisse",
+      "description": "Prépare une scène réaliste dans le style d’une vidéo verticale filmée sur le vif.",
+      "prompt": "**[Durée autorisée]**, format vertical **[ratio]**. Une seule prise, filmée à la main comme avec un smartphone, par **[personne tenant la caméra]**, à **[lieu, heure]**. Sujet principal : **[identité, tenue, action]**. Distance caméra : **[distance]**, hauteur : **[hauteur du regard ou autre]**. Lumière ambiante réelle : **[direction, intensité, couleur]**.\n\nMouvements naturels et légères corrections de cadrage. Exposition et mise au point cohérentes avec l’environnement, mouvements du sujet plausibles, peau et textures avec détails naturels. Pas de filtre beauté, de lissage excessif, d’éclairage de studio ni de mouvement de caméra impossible. Le sujet **[action en une phrase]** puis **[réaction ou fin]**. Son ambiant et dialogue **[si nécessaire, texte et langue]**, seulement si le mode prend en charge l’audio. Pas d’interface, de logo ou de sous-titres ajoutés.",
+      "file": "fr/05-video-smartphone.md"
+    },
+    "en": {
+      "title": "Smartphone video: a natural take, not a polished commercial",
+      "description": "Prepare a realistic scene that feels like a spontaneous vertical smartphone video.",
+      "prompt": "**[Supported duration]**, vertical **[aspect ratio]**. One continuous handheld smartphone-style take, filmed by **[camera operator]**, at **[location, time]**. Main subject: **[identity, outfit, action]**. Camera distance: **[distance]**, camera height: **[eye level or other]**. Realistic ambient light: **[direction, intensity, color]**.\n\nNatural movement and subtle framing corrections. Exposure and focus appropriate for the environment, plausible subject movement, natural detail in skin and textures. No beauty filter, excessive smoothing, studio lighting or impossible camera moves. The subject **[action in one sentence]** then **[reaction or ending]**. Ambient sound and dialogue **[if needed, exact line and language]**, only if the mode supports audio. No added interface, logos or subtitles.",
+      "file": "en/05-smartphone-video.md"
+    },
+    "engineCompatibility": "À valider par mode / Verify by mode"
+  },
+  {
+    "id": "kling-master",
+    "category": "video-prompts",
+    "engineCompatibility": "À valider par mode / Verify by mode",
+    "targetEngine": "Kling 4.5",
+    "fr": {
+      "title": "Kling 4.5 — Master Prompt",
+      "description": "Mettre en scène des personnages et des actions avec des références visuelles.",
+      "prompt": "Utilise [version exacte du moteur], [mode], [durée autorisée], [ratio], [résolution autorisée]. Sujet : [personnage, identité et tenue]. Lieu : [géographie, époque, trois repères]. Action : [objectif, action observable, conséquence]. Références : [numéro d’import → rôle de chaque fichier]. Respecte chaque référence validée, sans afficher les planches dans la vidéo. Ne fais aucune substitution silencieuse d’asset.\n\nPrécise le rôle narratif de chaque fichier : identité, décor ou accessoire. Plan [début–fin] : [cadrage], [position initiale des personnages], [geste précis], [mouvement de caméra motivé], [état de sortie]. Priorité à la lisibilité des gestes et à la stabilité des silhouettes. Si une référence visuelle n’est pas disponible dans ce mode, ne la remplace pas par une image de départ sans accord.\n\nSi le mode accepte plusieurs plans, emploie des coupes franches aux timecodes indiqués. Sinon produis un prompt autonome par plan et assemble au montage. Les timecodes doivent totaliser la durée choisie. Dialogue : [locuteur, texte exact, langue], un locuteur à la fois ; son ambiant seulement si pris en charge. Pas de musique de fond ni de sous-titres ajoutés. Aucun clone, changement de tenue, morphing entre plans ou déplacement injustifié du décor.",
+      "file": "fr/06-master-kling-45.md"
+    },
+    "en": {
+      "title": "Kling 4.5 — Master Prompt",
+      "description": "Stage characters and actions using visual references.",
+      "prompt": "Use [exact model version], [mode], [supported duration], [aspect ratio], [supported resolution]. Subject: [character, identity and outfit]. Setting: [geography, period, three landmarks]. Action: [goal, observable action, consequence]. References: [import number → role of each file]. Respect each approved reference without showing reference sheets in the video. Do not silently substitute assets.\n\nSpecify each file’s narrative role: identity, location or prop. Shot [start–end]: [framing], [initial character positions], [precise action], [motivated camera move], [exit state]. Prioritize readable gestures and stable silhouettes. If visual references are unavailable in this mode, do not replace them with a start image without approval.\n\nIf the mode supports multiple shots, use hard cuts at the stated timecodes. Otherwise write a standalone prompt for each shot and assemble in editing. Timecodes must sum to the selected duration. Dialogue: [speaker, exact line, language], one speaker at a time; ambient sound only if supported. No background music or added subtitles. No clones, outfit changes, morphing between shots or unjustified relocation of set elements.",
+      "file": "en/06-kling-45-master.md"
+    }
+  },
+  {
+    "id": "muse-master",
+    "category": "video-prompts",
+    "engineCompatibility": "À valider par mode / Verify by mode",
+    "targetEngine": "Muse Video 2",
+    "fr": {
+      "title": "Muse Video 2 — Master Prompt",
+      "description": "Construire des scènes dialoguées naturelles et des séquences réalistes.",
+      "prompt": "Utilise [version exacte du moteur], [mode], [durée autorisée], [ratio], [résolution autorisée]. Sujet : [personnage, identité et tenue]. Lieu : [géographie, époque, trois repères]. Action : [objectif, action observable, conséquence]. Références : [numéro d’import → rôle de chaque fichier]. Respecte chaque référence validée, sans afficher les planches dans la vidéo. Ne fais aucune substitution silencieuse d’asset.\n\nIntention de jeu : [émotion au début, évolution, réaction]. Pour chaque plan, identifier qui filme, où se trouve la caméra et qui parle. Réplique : [nom] dit exactement « [texte] » pendant [intervalle] ; les autres écoutent sans bouger les lèvres. Préserver les timbres et l’accent demandés. Privilégier des interactions crédibles, réactions silencieuses et son ambiant cohérent. Si le style est smartphone, éviter l’aspect publicitaire et les mouvements impossibles.\n\nSi le mode accepte plusieurs plans, emploie des coupes franches aux timecodes indiqués. Sinon produis un prompt autonome par plan et assemble au montage. Les timecodes doivent totaliser la durée choisie. Dialogue : [locuteur, texte exact, langue], un locuteur à la fois ; son ambiant seulement si pris en charge. Pas de musique de fond ni de sous-titres ajoutés. Aucun clone, changement de tenue, morphing entre plans ou déplacement injustifié du décor.",
+      "file": "fr/07-master-muse-2.md"
+    },
+    "en": {
+      "title": "Muse Video 2 — Master Prompt",
+      "description": "Build natural dialogue scenes and realistic footage.",
+      "prompt": "Use [exact model version], [mode], [supported duration], [aspect ratio], [supported resolution]. Subject: [character, identity and outfit]. Setting: [geography, period, three landmarks]. Action: [goal, observable action, consequence]. References: [import number → role of each file]. Respect each approved reference without showing reference sheets in the video. Do not silently substitute assets.\n\nActing intent: [opening emotion, development, reaction]. For each shot, specify who films, where the camera is and who speaks. Line: [name] says exactly “ [line] ” during [interval]; others listen without lip movement. Preserve requested voice qualities and accent. Favor credible interactions, silent reactions and consistent ambient sound. For smartphone style, avoid polished advertising aesthetics and impossible camera moves.\n\nIf the mode supports multiple shots, use hard cuts at the stated timecodes. Otherwise write a standalone prompt for each shot and assemble in editing. Timecodes must sum to the selected duration. Dialogue: [speaker, exact line, language], one speaker at a time; ambient sound only if supported. No background music or added subtitles. No clones, outfit changes, morphing between shots or unjustified relocation of set elements.",
+      "file": "en/07-muse-2-master.md"
+    }
+  },
+  {
+    "id": "happywan-master",
+    "category": "video-prompts",
+    "engineCompatibility": "À valider par mode / Verify by mode",
+    "targetEngine": "HappyWan",
+    "fr": {
+      "title": "HappyWan — Master Prompt",
+      "description": "Découper une scène animée rythmée sans perdre sa continuité.",
+      "prompt": "Utilise [version exacte du moteur], [mode], [durée autorisée], [ratio], [résolution autorisée]. Sujet : [personnage, identité et tenue]. Lieu : [géographie, époque, trois repères]. Action : [objectif, action observable, conséquence]. Références : [numéro d’import → rôle de chaque fichier]. Respecte chaque référence validée, sans afficher les planches dans la vidéo. Ne fais aucune substitution silencieuse d’asset.\n\nIndique la direction artistique, les proportions verrouillées, les expressions et les poses clés. Plan A : établir [lieu et position]. Plan B : développer [interaction]. Plan C : terminer sur [réaction exploitable]. Un mouvement principal par plan, anticipation puis action puis retombée ; éviter les actions simultanées ambiguës. Si une image de départ est utilisée, conserver sa composition initiale puis animer le sujet.\n\nSi le mode accepte plusieurs plans, emploie des coupes franches aux timecodes indiqués. Sinon produis un prompt autonome par plan et assemble au montage. Les timecodes doivent totaliser la durée choisie. Dialogue : [locuteur, texte exact, langue], un locuteur à la fois ; son ambiant seulement si pris en charge. Pas de musique de fond ni de sous-titres ajoutés. Aucun clone, changement de tenue, morphing entre plans ou déplacement injustifié du décor.",
+      "file": "fr/08-master-happywan.md"
+    },
+    "en": {
+      "title": "HappyWan — Master Prompt",
+      "description": "Break down a paced animated scene without losing continuity.",
+      "prompt": "Use [exact model version], [mode], [supported duration], [aspect ratio], [supported resolution]. Subject: [character, identity and outfit]. Setting: [geography, period, three landmarks]. Action: [goal, observable action, consequence]. References: [import number → role of each file]. Respect each approved reference without showing reference sheets in the video. Do not silently substitute assets.\n\nSpecify art direction, locked proportions, expressions and key poses. Shot A: establish [location and position]. Shot B: develop [interaction]. Shot C: end on [usable reaction]. One primary movement per shot, anticipation then action then settle; avoid ambiguous simultaneous actions. If using a start image, preserve its initial composition before animating the subject.\n\nIf the mode supports multiple shots, use hard cuts at the stated timecodes. Otherwise write a standalone prompt for each shot and assemble in editing. Timecodes must sum to the selected duration. Dialogue: [speaker, exact line, language], one speaker at a time; ambient sound only if supported. No background music or added subtitles. No clones, outfit changes, morphing between shots or unjustified relocation of set elements.",
+      "file": "en/08-happywan-master.md"
+    }
+  },
+  {
+    "id": "seedance-master",
+    "category": "video-prompts",
+    "engineCompatibility": "À valider par mode / Verify by mode",
+    "targetEngine": "Seedance",
+    "fr": {
+      "title": "Seedance — Master Prompt",
+      "description": "Préparer une séquence visuelle structurée pour la variante disponible.",
+      "prompt": "Utilise [version exacte du moteur], [mode], [durée autorisée], [ratio], [résolution autorisée]. Sujet : [personnage, identité et tenue]. Lieu : [géographie, époque, trois repères]. Action : [objectif, action observable, conséquence]. Références : [numéro d’import → rôle de chaque fichier]. Respecte chaque référence validée, sans afficher les planches dans la vidéo. Ne fais aucune substitution silencieuse d’asset.\n\nDéfinis le mouvement de caméra avec départ, trajet et point d’arrivée. Pour une scène guidée par références, indiquer le rôle de chaque image, vidéo ou audio seulement si accepté par le mode. Si le mode impose un format depuis l’image, préserver ce format. Décris les états d’entrée et de sortie de chaque plan ; en image vers vidéo, privilégier une action continue et un seul cadrage. Ne jamais présumer que les variantes Flash et standard ont les mêmes capacités.\n\nSi le mode accepte plusieurs plans, emploie des coupes franches aux timecodes indiqués. Sinon produis un prompt autonome par plan et assemble au montage. Les timecodes doivent totaliser la durée choisie. Dialogue : [locuteur, texte exact, langue], un locuteur à la fois ; son ambiant seulement si pris en charge. Pas de musique de fond ni de sous-titres ajoutés. Aucun clone, changement de tenue, morphing entre plans ou déplacement injustifié du décor.",
+      "file": "fr/09-master-seedance.md"
+    },
+    "en": {
+      "title": "Seedance — Master Prompt",
+      "description": "Prepare a structured visual sequence for the available variant.",
+      "prompt": "Use [exact model version], [mode], [supported duration], [aspect ratio], [supported resolution]. Subject: [character, identity and outfit]. Setting: [geography, period, three landmarks]. Action: [goal, observable action, consequence]. References: [import number → role of each file]. Respect each approved reference without showing reference sheets in the video. Do not silently substitute assets.\n\nDefine camera motion with start, path and destination. For a reference-guided scene, state the role of each image, video or audio only when accepted by the mode. If the mode derives aspect ratio from the image, preserve it. Describe each shot’s entry and exit states; in image-to-video, favor continuous action and one framing. Never assume Flash and standard variants have identical capabilities.\n\nIf the mode supports multiple shots, use hard cuts at the stated timecodes. Otherwise write a standalone prompt for each shot and assemble in editing. Timecodes must sum to the selected duration. Dialogue: [speaker, exact line, language], one speaker at a time; ambient sound only if supported. No background music or added subtitles. No clones, outfit changes, morphing between shots or unjustified relocation of set elements.",
+      "file": "en/09-seedance-master.md"
+    }
+  },
+  {
+    "id": "ugc-ad",
+    "category": "video-prompts",
+    "engineCompatibility": "À valider par mode / Verify by mode",
+    "fr": {
+      "title": "Publicité UGC — hook, preuve, CTA",
+      "description": "Construire une publicité courte et authentique.",
+      "prompt": "Produit : [produit et bénéfice vérifiable]. Public : [cible]. Angle : [problème concret]. Format [ratio], durée [durée]. Hook : [phrase concise et action visible]. Démonstration : [usage réel ou représentation fidèle, sans résultats inventés]. Réaction : [bénéfice constaté]. CTA : « [action exacte] ». Cadre smartphone naturel, jeu spontané, décor crédible. Afficher la mention publicitaire et les textes de marque au montage si nécessaire ; ne pas inventer de témoignage réel.",
+      "file": "fr/10-publicite-ugc.md"
+    },
+    "en": {
+      "title": "UGC ad — hook, proof, CTA",
+      "description": "Build a short, authentic advertisement.",
+      "prompt": "Product: [product and verifiable benefit]. Audience: [target]. Angle: [specific problem]. Format [ratio], duration [duration]. Hook: [concise line and visible action]. Demonstration: [actual use or faithful representation, no invented results]. Reaction: [observed benefit]. CTA: “[exact action]”. Natural smartphone framing, spontaneous delivery, credible location. Add advertising disclosures and brand text in editing when needed; do not invent a real testimonial.",
+      "file": "en/10-ugc-ad.md"
+    }
+  },
+  {
+    "id": "animated-series",
+    "category": "production-guides",
+    "engineCompatibility": "À valider par mode / Verify by mode",
+    "fr": {
+      "title": "Série animée 3D — bible de production",
+      "description": "Créer une bible réutilisable avant les épisodes.",
+      "prompt": "À partir de [concept et public], rédige une bible originale : logline, genre, ton, règles de l’univers, personnages (ID, taille relative, silhouette, visage, voix, tenue par période), lieux (ID, repères, accès, éclairage), accessoires récurrents, palette, matériaux, caméra, rythme. Pour chaque épisode : objectif, scènes, état d’entrée/sortie, conflits, changements justifiés et intrigues ouvertes. Distingue le canon approuvé des propositions. Produis un registre d’assets versionné et la liste des planches à créer, sans écraser les masters. Style 3D de long métrage familial original, expressivité et matériaux cohérents, pas de personnages ou de designs d’œuvres existantes.",
+      "file": "fr/11-serie-animee-3d.md"
+    },
+    "en": {
+      "title": "3D animated series — production bible",
+      "description": "Create a reusable series bible before producing episodes.",
+      "prompt": "From [concept and audience], write an original bible: logline, genre, tone, world rules, characters (ID, relative height, silhouette, face, voice, wardrobe per period), locations (ID, landmarks, access, lighting), recurring props, palette, materials, camera and pacing. Per episode: goal, scenes, entry/exit state, conflict, justified changes and open plot threads. Separate approved canon from suggestions. Produce a versioned asset register and a list of reference sheets to create without overwriting masters. Original family-feature 3D aesthetic, expressive acting and consistent materials; no characters or designs from existing works.",
+      "file": "en/11-3d-animated-series.md"
+    }
+  },
+  {
+    "id": "art-direction",
+    "category": "production-guides",
+    "engineCompatibility": "À valider par mode / Verify by mode",
+    "fr": {
+      "title": "Direction artistique — lookbook",
+      "description": "Verrouiller les règles de rendu d’une production.",
+      "prompt": "Pour [projet, genre, époque], crée un lookbook textuel : palette (dominante, secondaires, accent), silhouette, proportions, matières, éclairage (sources, contraste, température), environnement, composition, texture, profondeur, mouvement caméra, niveau de réalisme. Définis trois plans tests : portrait, plan large, action. Fournis pour chacun un prompt image et une liste de points identiques entre plans. Sépare les règles verrouillées des variables propres à la scène. Propose une direction originale, sans recopier une œuvre ou un design existant.",
+      "file": "fr/12-direction-artistique.md"
+    },
+    "en": {
+      "title": "Art direction — lookbook",
+      "description": "Lock the visual rules of a production.",
+      "prompt": "For [project, genre, period], create a text lookbook: palette (dominant, secondary, accent), silhouette, proportions, materials, lighting (sources, contrast, temperature), environment, composition, texture, depth, camera motion, realism level. Define three test shots: portrait, wide shot, action. For each, provide an image prompt and a list of invariants. Separate locked rules from scene-specific variables. Propose an original direction without copying an existing work or design.",
+      "file": "en/12-art-direction.md"
+    }
+  },
+  {
+    "id": "storyboard",
+    "category": "production-guides",
+    "engineCompatibility": "À valider par mode / Verify by mode",
+    "fr": {
+      "title": "Storyboard — de l’histoire aux plans",
+      "description": "Préparer un storyboard et une liste d’assets.",
+      "prompt": "À partir de [scénario], fais un tableau : scène, plan, début, fin, durée, valeur de plan, position et axe caméra, action visible, dialogue exact, son, références requises, raccord d’entrée, raccord de sortie. Indique l’intention narrative de chaque coupe. Prépare un prompt image autonome par vignette, pas une planche à utiliser comme première image vidéo. Additionne les durées et identifie les plans qui peuvent être réunis si le moteur le permet. Préserve les événements du scénario et signale les ambiguïtés.",
+      "file": "fr/13-storyboard.md"
+    },
+    "en": {
+      "title": "Storyboard — from story to shots",
+      "description": "Prepare a storyboard and asset list.",
+      "prompt": "From [script], make a table: scene, shot, start, end, duration, framing, camera position and axis, visible action, exact dialogue, sound, required references, entry continuity and exit continuity. State the narrative intent of each cut. Prepare a standalone image prompt per panel, not a sheet to use as the video start image. Sum durations and identify shots that can be grouped if the model supports it. Preserve script events and flag ambiguities.",
+      "file": "en/13-storyboard.md"
+    }
+  },
+  {
+    "id": "dialogue-lipsync",
+    "category": "video-prompts",
+    "engineCompatibility": "À valider par mode / Verify by mode",
+    "fr": {
+      "title": "Dialogues — voix et synchronisation labiale",
+      "description": "Éviter les confusions de locuteurs et préserver le jeu.",
+      "prompt": "Scène [lieu, contexte], langue [langue], voix autorisées [caractéristiques distinctes par personnage]. Répartis les répliques par intervalle réaliste : [début–fin, nom, texte exact, intention]. Une seule personne parle à la fois ; les autres écoutent avec réactions normales, bouche fermée hors réactions non verbales. Évite les plans où le locuteur est caché si la synchro est importante. Prévois pauses et respirations. Si l’audio ou la synchro précise n’est pas disponible, propose un plan de doublage au montage plutôt que de prétendre les garantir.",
+      "file": "fr/14-dialogues-lipsync.md"
+    },
+    "en": {
+      "title": "Dialogue — voice and lip sync",
+      "description": "Avoid speaker confusion and preserve acting.",
+      "prompt": "Scene [location, context], language [language], authorized voices [distinct character qualities]. Assign lines to realistic intervals: [start–end, name, exact line, intent]. One speaker at a time; others listen with natural reactions, mouths closed except nonverbal reactions. Avoid hiding the speaker if sync matters. Allow pauses and breaths. If audio or precise sync is unavailable, propose dubbing in editing rather than claiming it is guaranteed.",
+      "file": "en/14-dialogue-lipsync.md"
+    }
+  },
+  {
+    "id": "continuity",
+    "category": "production-guides",
+    "engineCompatibility": "À valider par mode / Verify by mode",
+    "fr": {
+      "title": "Script Supervisor — continuité entre scènes",
+      "description": "Vérifier les raccords avant de dépenser des crédits vidéo.",
+      "prompt": "Analyse [scénario, bible, dernière image validée]. Pour chaque scène, crée une fiche d’état d’entrée et de sortie : lieu/heure, position de chaque personnage, orientation, regard, vêtement, état physique, objet tenu (quelle main), portes/meubles, état émotionnel et information connue. Compare avec la scène précédente sur la bonne chronologie. Liste les écarts et classe-les : changement justifié, erreur à corriger, choix à valider. Ne transforme pas une proposition en canon. Rédige la correction minimale et les contraintes à ajouter au prochain prompt ; réutilise les assets validés.",
+      "file": "fr/15-continuite-scenes.md"
+    },
+    "en": {
+      "title": "Script Supervisor — scene continuity",
+      "description": "Check continuity before spending video credits.",
+      "prompt": "Analyze [script, bible, last approved frame]. For each scene, create entry and exit states: location/time, each character’s position, orientation, gaze, outfit, physical state, held prop (which hand), doors/furniture, emotional state and known information. Compare with the previous scene in the correct timeline. Classify differences: justified change, error to correct, choice to approve. Do not turn a proposal into canon. Write the smallest correction and constraints for the next prompt; reuse approved assets.",
+      "file": "en/15-scene-continuity.md"
+    }
+  },
+  {
+    "id": "multishot-general",
+    "category": "multishot",
+    "engineCompatibility": "À valider par mode / Verify by mode",
+    "fr": {
+      "title": "Multishot Framework — universel",
+      "description": "Le cadre commun à tous les genres.",
+      "prompt": "Agis comme réalisateur et chef opérateur. À partir de [scénario], [direction artistique], [personnages et références], [lieu], [moteur/version/mode], [durée totale], [ratio], prépare la scène sans lancer de génération. Donne d’abord l’objectif narratif et la liste numérotée des références (ID, rôle, version, ordre d’import), puis un état d’entrée et de sortie par personnage et lieu. Crée un tableau de plans : timecodes, durée, composition, axe/position caméra, action et jeu, dialogue exact/son, raccord entrée/sortie. Rédige ensuite un prompt vidéo autonome prêt à copier, ou un prompt par clip si le mode nécessite des plans séparés. N’invente pas de référence disponible ni de capacité du moteur.\n\nConstruis cinq temps : orientation, intention, action, conséquence, raccord final. Coupe uniquement pour révéler une information, une réaction ou une nouvelle échelle. Garde les directions de regard et la géographie sur un axe stable ; annoncer un changement d’axe avec un plan neutre.\n\nSi le mode accepte plusieurs plans, emploie des coupes franches aux timecodes indiqués. Sinon produis un prompt autonome par plan et assemble au montage. Les timecodes doivent totaliser la durée choisie. Dialogue : [locuteur, texte exact, langue], un locuteur à la fois ; son ambiant seulement si pris en charge. Pas de musique de fond ni de sous-titres ajoutés. Aucun clone, changement de tenue, morphing entre plans ou déplacement injustifié du décor.",
+      "file": "fr/16-multishot-universel.md"
+    },
+    "en": {
+      "title": "Multishot Framework — universal",
+      "description": "The shared framework for any genre.",
+      "prompt": "Act as director and cinematographer. From [script], [art direction], [characters and references], [location], [model/version/mode], [total duration], [aspect ratio], prepare the scene without generating it. Start with the narrative goal and numbered reference list (ID, role, version, import order), then an entry and exit state for each character and location. Create a shot table: timecodes, duration, composition, camera axis/position, action and acting, exact dialogue/sound, entry/exit continuity. Then write a standalone copy-ready video prompt, or one prompt per clip if the mode requires separate shots. Do not invent available references or model capabilities.\n\nBuild five beats: orientation, intention, action, consequence, final continuity. Cut only to reveal information, a reaction or a new scale. Preserve eyelines and geography on a stable axis; establish an axis change with a neutral shot.\n\nIf the mode supports multiple shots, use hard cuts at the stated timecodes. Otherwise write a standalone prompt for each shot and assemble in editing. Timecodes must sum to the selected duration. Dialogue: [speaker, exact line, language], one speaker at a time; ambient sound only if supported. No background music or added subtitles. No clones, outfit changes, morphing between shots or unjustified relocation of set elements.",
+      "file": "en/16-multishot-universal.md"
+    }
+  },
+  {
+    "id": "multishot-manga",
+    "category": "multishot",
+    "engineCompatibility": "À valider par mode / Verify by mode",
+    "fr": {
+      "title": "Multishot Framework — manga / anime 2D",
+      "description": "Une séquence originale à l’esthétique manga animée.",
+      "prompt": "Agis comme réalisateur et chef opérateur. À partir de [scénario], [direction artistique], [personnages et références], [lieu], [moteur/version/mode], [durée totale], [ratio], prépare la scène sans lancer de génération. Donne d’abord l’objectif narratif et la liste numérotée des références (ID, rôle, version, ordre d’import), puis un état d’entrée et de sortie par personnage et lieu. Crée un tableau de plans : timecodes, durée, composition, axe/position caméra, action et jeu, dialogue exact/son, raccord entrée/sortie. Rédige ensuite un prompt vidéo autonome prêt à copier, ou un prompt par clip si le mode nécessite des plans séparés. N’invente pas de référence disponible ni de capacité du moteur.\n\nContours nets, aplats cel-shading, ombres dessinées, poses expressives et économie de mouvement. Alterner plan d’établissement, regard, détail symbolique et pose forte. Les lignes de vitesse servent uniquement l’action ; conserver visage, coiffure, costume, échelle et axe. Pas de bulles ni de cases à l’écran sauf demande pour une planche fixe.\n\nSi le mode accepte plusieurs plans, emploie des coupes franches aux timecodes indiqués. Sinon produis un prompt autonome par plan et assemble au montage. Les timecodes doivent totaliser la durée choisie. Dialogue : [locuteur, texte exact, langue], un locuteur à la fois ; son ambiant seulement si pris en charge. Pas de musique de fond ni de sous-titres ajoutés. Aucun clone, changement de tenue, morphing entre plans ou déplacement injustifié du décor.",
+      "file": "fr/17-multishot-manga.md"
+    },
+    "en": {
+      "title": "Multishot Framework — manga / 2D anime",
+      "description": "An original animated manga-inspired sequence.",
+      "prompt": "Act as director and cinematographer. From [script], [art direction], [characters and references], [location], [model/version/mode], [total duration], [aspect ratio], prepare the scene without generating it. Start with the narrative goal and numbered reference list (ID, role, version, import order), then an entry and exit state for each character and location. Create a shot table: timecodes, duration, composition, camera axis/position, action and acting, exact dialogue/sound, entry/exit continuity. Then write a standalone copy-ready video prompt, or one prompt per clip if the mode requires separate shots. Do not invent available references or model capabilities.\n\nCrisp outlines, cel-shaded colors, drawn shadows, expressive poses and economical movement. Alternate establishing shot, gaze, symbolic detail and strong pose. Speed lines only support action; preserve face, hair, costume, scale and axis. No speech bubbles or panels on screen unless requested for a still page.\n\nIf the mode supports multiple shots, use hard cuts at the stated timecodes. Otherwise write a standalone prompt for each shot and assemble in editing. Timecodes must sum to the selected duration. Dialogue: [speaker, exact line, language], one speaker at a time; ambient sound only if supported. No background music or added subtitles. No clones, outfit changes, morphing between shots or unjustified relocation of set elements.",
+      "file": "en/17-multishot-manga.md"
+    }
+  },
+  {
+    "id": "multishot-3d",
+    "category": "multishot",
+    "engineCompatibility": "À valider par mode / Verify by mode",
+    "fr": {
+      "title": "Multishot Framework — animation 3D cinéma",
+      "description": "Animation familiale 3D expressive et direction artistique originale.",
+      "prompt": "Agis comme réalisateur et chef opérateur. À partir de [scénario], [direction artistique], [personnages et références], [lieu], [moteur/version/mode], [durée totale], [ratio], prépare la scène sans lancer de génération. Donne d’abord l’objectif narratif et la liste numérotée des références (ID, rôle, version, ordre d’import), puis un état d’entrée et de sortie par personnage et lieu. Crée un tableau de plans : timecodes, durée, composition, axe/position caméra, action et jeu, dialogue exact/son, raccord entrée/sortie. Rédige ensuite un prompt vidéo autonome prêt à copier, ou un prompt par clip si le mode nécessite des plans séparés. N’invente pas de référence disponible ni de capacité du moteur.\n\nFormes stylisées originales, matériaux crédibles, lumière douce motivée, acting lisible par silhouette et expression. Utiliser anticipation, action et retombée ; garder les tailles relatives, les traits et l’emplacement des accessoires. Le comique ou l’émotion vient du jeu, pas d’un visage qui change de forme entre les plans.\n\nSi le mode accepte plusieurs plans, emploie des coupes franches aux timecodes indiqués. Sinon produis un prompt autonome par plan et assemble au montage. Les timecodes doivent totaliser la durée choisie. Dialogue : [locuteur, texte exact, langue], un locuteur à la fois ; son ambiant seulement si pris en charge. Pas de musique de fond ni de sous-titres ajoutés. Aucun clone, changement de tenue, morphing entre plans ou déplacement injustifié du décor.",
+      "file": "fr/18-multishot-animation-3d.md"
+    },
+    "en": {
+      "title": "Multishot Framework — cinematic 3D animation",
+      "description": "Expressive family-feature 3D animation with original art direction.",
+      "prompt": "Act as director and cinematographer. From [script], [art direction], [characters and references], [location], [model/version/mode], [total duration], [aspect ratio], prepare the scene without generating it. Start with the narrative goal and numbered reference list (ID, role, version, import order), then an entry and exit state for each character and location. Create a shot table: timecodes, duration, composition, camera axis/position, action and acting, exact dialogue/sound, entry/exit continuity. Then write a standalone copy-ready video prompt, or one prompt per clip if the mode requires separate shots. Do not invent available references or model capabilities.\n\nOriginal stylized shapes, believable materials, motivated soft lighting, readable silhouette and facial acting. Use anticipation, action and settling; preserve relative heights, features and prop locations. Comedy or emotion comes from performance, not a face changing shape between shots.\n\nIf the mode supports multiple shots, use hard cuts at the stated timecodes. Otherwise write a standalone prompt for each shot and assemble in editing. Timecodes must sum to the selected duration. Dialogue: [speaker, exact line, language], one speaker at a time; ambient sound only if supported. No background music or added subtitles. No clones, outfit changes, morphing between shots or unjustified relocation of set elements.",
+      "file": "en/18-multishot-3d-animation.md"
+    }
+  },
+  {
+    "id": "multishot-combat",
+    "category": "multishot",
+    "engineCompatibility": "À valider par mode / Verify by mode",
+    "fr": {
+      "title": "Multishot Framework — combat fictif",
+      "description": "Chorégraphie spectaculaire et lisible sans confusion des silhouettes.",
+      "prompt": "Agis comme réalisateur et chef opérateur. À partir de [scénario], [direction artistique], [personnages et références], [lieu], [moteur/version/mode], [durée totale], [ratio], prépare la scène sans lancer de génération. Donne d’abord l’objectif narratif et la liste numérotée des références (ID, rôle, version, ordre d’import), puis un état d’entrée et de sortie par personnage et lieu. Crée un tableau de plans : timecodes, durée, composition, axe/position caméra, action et jeu, dialogue exact/son, raccord entrée/sortie. Rédige ensuite un prompt vidéo autonome prêt à copier, ou un prompt par clip si le mode nécessite des plans séparés. N’invente pas de référence disponible ni de capacité du moteur.\n\nCombat de fiction non graphique entre personnages originaux. Établir les deux silhouettes, distances, ligne d’action et limites du décor. Décrire une action principale et sa réaction par plan, en privilégiant poses, esquives stylisées, impacts visuels non sanglants et retombées. Aucun doublon de combattant, téléportation ni changement arbitraire de côté ; ne pas détailler de techniques réelles permettant de blesser.\n\nSi le mode accepte plusieurs plans, emploie des coupes franches aux timecodes indiqués. Sinon produis un prompt autonome par plan et assemble au montage. Les timecodes doivent totaliser la durée choisie. Dialogue : [locuteur, texte exact, langue], un locuteur à la fois ; son ambiant seulement si pris en charge. Pas de musique de fond ni de sous-titres ajoutés. Aucun clone, changement de tenue, morphing entre plans ou déplacement injustifié du décor.",
+      "file": "fr/19-multishot-combat.md"
+    },
+    "en": {
+      "title": "Multishot Framework — fictional combat",
+      "description": "Spectacular readable choreography without confusing silhouettes.",
+      "prompt": "Act as director and cinematographer. From [script], [art direction], [characters and references], [location], [model/version/mode], [total duration], [aspect ratio], prepare the scene without generating it. Start with the narrative goal and numbered reference list (ID, role, version, import order), then an entry and exit state for each character and location. Create a shot table: timecodes, duration, composition, camera axis/position, action and acting, exact dialogue/sound, entry/exit continuity. Then write a standalone copy-ready video prompt, or one prompt per clip if the mode requires separate shots. Do not invent available references or model capabilities.\n\nNon-graphic fictional combat between original characters. Establish both silhouettes, distances, action line and set boundaries. Describe one main action and reaction per shot, favoring poses, stylized dodges, non-bloody visual impacts and settling. No duplicated fighters, teleportation or arbitrary side swaps; do not detail real injury techniques.\n\nIf the mode supports multiple shots, use hard cuts at the stated timecodes. Otherwise write a standalone prompt for each shot and assemble in editing. Timecodes must sum to the selected duration. Dialogue: [speaker, exact line, language], one speaker at a time; ambient sound only if supported. No background music or added subtitles. No clones, outfit changes, morphing between shots or unjustified relocation of set elements.",
+      "file": "en/19-multishot-combat.md"
+    }
+  },
+  {
+    "id": "multishot-comics",
+    "category": "multishot",
+    "engineCompatibility": "À valider par mode / Verify by mode",
+    "fr": {
+      "title": "Multishot Framework — comics",
+      "description": "Esthétique de bande dessinée dynamique, personnages originaux.",
+      "prompt": "Agis comme réalisateur et chef opérateur. À partir de [scénario], [direction artistique], [personnages et références], [lieu], [moteur/version/mode], [durée totale], [ratio], prépare la scène sans lancer de génération. Donne d’abord l’objectif narratif et la liste numérotée des références (ID, rôle, version, ordre d’import), puis un état d’entrée et de sortie par personnage et lieu. Crée un tableau de plans : timecodes, durée, composition, axe/position caméra, action et jeu, dialogue exact/son, raccord entrée/sortie. Rédige ensuite un prompt vidéo autonome prêt à copier, ou un prompt par clip si le mode nécessite des plans séparés. N’invente pas de référence disponible ni de capacité du moteur.\n\nEncrage expressif, aplats, trames discrètes, contrastes forts, compositions graphiques. Faire correspondre les coupes à des changements d’échelle comme une succession de cases, mais conserver la vidéo plein écran. Les effets graphiques ne remplacent pas la continuité des silhouettes, costumes et décors.\n\nSi le mode accepte plusieurs plans, emploie des coupes franches aux timecodes indiqués. Sinon produis un prompt autonome par plan et assemble au montage. Les timecodes doivent totaliser la durée choisie. Dialogue : [locuteur, texte exact, langue], un locuteur à la fois ; son ambiant seulement si pris en charge. Pas de musique de fond ni de sous-titres ajoutés. Aucun clone, changement de tenue, morphing entre plans ou déplacement injustifié du décor.",
+      "file": "fr/20-multishot-comics.md"
+    },
+    "en": {
+      "title": "Multishot Framework — comics",
+      "description": "Dynamic comic-book aesthetic with original characters.",
+      "prompt": "Act as director and cinematographer. From [script], [art direction], [characters and references], [location], [model/version/mode], [total duration], [aspect ratio], prepare the scene without generating it. Start with the narrative goal and numbered reference list (ID, role, version, import order), then an entry and exit state for each character and location. Create a shot table: timecodes, duration, composition, camera axis/position, action and acting, exact dialogue/sound, entry/exit continuity. Then write a standalone copy-ready video prompt, or one prompt per clip if the mode requires separate shots. Do not invent available references or model capabilities.\n\nExpressive ink, flat colors, subtle halftone, strong contrast, graphic composition. Match cuts to changes in scale like a sequence of panels, but keep full-screen video. Graphic effects do not replace continuity of silhouettes, costumes and settings.\n\nIf the mode supports multiple shots, use hard cuts at the stated timecodes. Otherwise write a standalone prompt for each shot and assemble in editing. Timecodes must sum to the selected duration. Dialogue: [speaker, exact line, language], one speaker at a time; ambient sound only if supported. No background music or added subtitles. No clones, outfit changes, morphing between shots or unjustified relocation of set elements.",
+      "file": "en/20-multishot-comics.md"
+    }
+  },
+  {
+    "id": "multishot-cinematic",
+    "category": "multishot",
+    "engineCompatibility": "À valider par mode / Verify by mode",
+    "fr": {
+      "title": "Multishot Framework — cinéma réaliste",
+      "description": "Une grammaire de cinéma pour drame, suspense ou récit réaliste.",
+      "prompt": "Agis comme réalisateur et chef opérateur. À partir de [scénario], [direction artistique], [personnages et références], [lieu], [moteur/version/mode], [durée totale], [ratio], prépare la scène sans lancer de génération. Donne d’abord l’objectif narratif et la liste numérotée des références (ID, rôle, version, ordre d’import), puis un état d’entrée et de sortie par personnage et lieu. Crée un tableau de plans : timecodes, durée, composition, axe/position caméra, action et jeu, dialogue exact/son, raccord entrée/sortie. Rédige ensuite un prompt vidéo autonome prêt à copier, ou un prompt par clip si le mode nécessite des plans séparés. N’invente pas de référence disponible ni de capacité du moteur.\n\nCaméra physiquement plausible, objectif et profondeur cohérents, sources lumineuses motivées, jeu retenu, textures naturelles. Faire monter la tension par la durée du regard, le hors-champ et l’information révélée, sans ajouter d’événement non prévu. Respecter l’axe et les trajectoires entre les plans.\n\nSi le mode accepte plusieurs plans, emploie des coupes franches aux timecodes indiqués. Sinon produis un prompt autonome par plan et assemble au montage. Les timecodes doivent totaliser la durée choisie. Dialogue : [locuteur, texte exact, langue], un locuteur à la fois ; son ambiant seulement si pris en charge. Pas de musique de fond ni de sous-titres ajoutés. Aucun clone, changement de tenue, morphing entre plans ou déplacement injustifié du décor.",
+      "file": "fr/21-multishot-cinema-realiste.md"
+    },
+    "en": {
+      "title": "Multishot Framework — live-action cinema",
+      "description": "Cinematic grammar for drama, suspense or realistic narrative.",
+      "prompt": "Act as director and cinematographer. From [script], [art direction], [characters and references], [location], [model/version/mode], [total duration], [aspect ratio], prepare the scene without generating it. Start with the narrative goal and numbered reference list (ID, role, version, import order), then an entry and exit state for each character and location. Create a shot table: timecodes, duration, composition, camera axis/position, action and acting, exact dialogue/sound, entry/exit continuity. Then write a standalone copy-ready video prompt, or one prompt per clip if the mode requires separate shots. Do not invent available references or model capabilities.\n\nPhysically plausible camera, consistent lens and depth, motivated light sources, restrained acting and natural textures. Build tension through gaze duration, off-screen space and revealed information without adding unplanned events. Preserve axis and trajectories between shots.\n\nIf the mode supports multiple shots, use hard cuts at the stated timecodes. Otherwise write a standalone prompt for each shot and assemble in editing. Timecodes must sum to the selected duration. Dialogue: [speaker, exact line, language], one speaker at a time; ambient sound only if supported. No background music or added subtitles. No clones, outfit changes, morphing between shots or unjustified relocation of set elements.",
+      "file": "en/21-multishot-live-action.md"
+    }
+  },
+  {
+    "id": "multishot-comedy",
+    "category": "multishot",
+    "engineCompatibility": "À valider par mode / Verify by mode",
+    "fr": {
+      "title": "Multishot Framework — comédie dialoguée",
+      "description": "Préserver le tempo comique et l’attribution des répliques.",
+      "prompt": "Agis comme réalisateur et chef opérateur. À partir de [scénario], [direction artistique], [personnages et références], [lieu], [moteur/version/mode], [durée totale], [ratio], prépare la scène sans lancer de génération. Donne d’abord l’objectif narratif et la liste numérotée des références (ID, rôle, version, ordre d’import), puis un état d’entrée et de sortie par personnage et lieu. Crée un tableau de plans : timecodes, durée, composition, axe/position caméra, action et jeu, dialogue exact/son, raccord entrée/sortie. Rédige ensuite un prompt vidéo autonome prêt à copier, ou un prompt par clip si le mode nécessite des plans séparés. N’invente pas de référence disponible ni de capacité du moteur.\n\nInstaller la situation, préparer la chute, laisser un temps de réaction, puis révéler la conséquence. Un locuteur par intervalle, gestes naturels, contrechamps des auditeurs silencieux. Ne pas multiplier les effets ou regards caméra sans justification ; la coupe doit servir la blague.\n\nSi le mode accepte plusieurs plans, emploie des coupes franches aux timecodes indiqués. Sinon produis un prompt autonome par plan et assemble au montage. Les timecodes doivent totaliser la durée choisie. Dialogue : [locuteur, texte exact, langue], un locuteur à la fois ; son ambiant seulement si pris en charge. Pas de musique de fond ni de sous-titres ajoutés. Aucun clone, changement de tenue, morphing entre plans ou déplacement injustifié du décor.",
+      "file": "fr/22-multishot-comedie.md"
+    },
+    "en": {
+      "title": "Multishot Framework — dialogue comedy",
+      "description": "Preserve comedic timing and speaker attribution.",
+      "prompt": "Act as director and cinematographer. From [script], [art direction], [characters and references], [location], [model/version/mode], [total duration], [aspect ratio], prepare the scene without generating it. Start with the narrative goal and numbered reference list (ID, role, version, import order), then an entry and exit state for each character and location. Create a shot table: timecodes, duration, composition, camera axis/position, action and acting, exact dialogue/sound, entry/exit continuity. Then write a standalone copy-ready video prompt, or one prompt per clip if the mode requires separate shots. Do not invent available references or model capabilities.\n\nSet up the situation, prepare the punchline, allow a reaction beat, then reveal the consequence. One speaker per interval, natural gestures and reverse shots of silent listeners. Avoid unnecessary effects or camera glances; the cut serves the joke.\n\nIf the mode supports multiple shots, use hard cuts at the stated timecodes. Otherwise write a standalone prompt for each shot and assemble in editing. Timecodes must sum to the selected duration. Dialogue: [speaker, exact line, language], one speaker at a time; ambient sound only if supported. No background music or added subtitles. No clones, outfit changes, morphing between shots or unjustified relocation of set elements.",
+      "file": "en/22-multishot-comedy.md"
+    }
+  },
+  {
+    "id": "multishot-smartphone",
+    "category": "multishot",
+    "engineCompatibility": "À valider par mode / Verify by mode",
+    "fr": {
+      "title": "Multishot Framework — smartphone / vlog",
+      "description": "Des séquences réalistes façon vidéo sociale spontanée.",
+      "prompt": "Agis comme réalisateur et chef opérateur. À partir de [scénario], [direction artistique], [personnages et références], [lieu], [moteur/version/mode], [durée totale], [ratio], prépare la scène sans lancer de génération. Donne d’abord l’objectif narratif et la liste numérotée des références (ID, rôle, version, ordre d’import), puis un état d’entrée et de sortie par personnage et lieu. Crée un tableau de plans : timecodes, durée, composition, axe/position caméra, action et jeu, dialogue exact/son, raccord entrée/sortie. Rédige ensuite un prompt vidéo autonome prêt à copier, ou un prompt par clip si le mode nécessite des plans séparés. N’invente pas de référence disponible ni de capacité du moteur.\n\nChaque plan est filmé par une personne identifiée, avec position, hauteur, orientation et raison du changement de cadrage. Visuels naturels, détails de peau, lumière ambiante, micro-corrections réalistes. Si c’est censé être une prise continue, ne pas insérer de coupe impossible : utiliser un seul plan. Si plusieurs prises, les coupes doivent correspondre à des enregistrements plausibles.\n\nSi le mode accepte plusieurs plans, emploie des coupes franches aux timecodes indiqués. Sinon produis un prompt autonome par plan et assemble au montage. Les timecodes doivent totaliser la durée choisie. Dialogue : [locuteur, texte exact, langue], un locuteur à la fois ; son ambiant seulement si pris en charge. Pas de musique de fond ni de sous-titres ajoutés. Aucun clone, changement de tenue, morphing entre plans ou déplacement injustifié du décor.",
+      "file": "fr/23-multishot-smartphone.md"
+    },
+    "en": {
+      "title": "Multishot Framework — smartphone / vlog",
+      "description": "Realistic sequences with spontaneous social-video aesthetics.",
+      "prompt": "Act as director and cinematographer. From [script], [art direction], [characters and references], [location], [model/version/mode], [total duration], [aspect ratio], prepare the scene without generating it. Start with the narrative goal and numbered reference list (ID, role, version, import order), then an entry and exit state for each character and location. Create a shot table: timecodes, duration, composition, camera axis/position, action and acting, exact dialogue/sound, entry/exit continuity. Then write a standalone copy-ready video prompt, or one prompt per clip if the mode requires separate shots. Do not invent available references or model capabilities.\n\nEach shot is filmed by an identified person, with position, height, orientation and reason for reframing. Natural visuals, skin detail, ambient light and realistic micro-corrections. If intended as one continuous take, do not insert impossible cuts: use one shot. With several takes, cuts must match plausible recordings.\n\nIf the mode supports multiple shots, use hard cuts at the stated timecodes. Otherwise write a standalone prompt for each shot and assemble in editing. Timecodes must sum to the selected duration. Dialogue: [speaker, exact line, language], one speaker at a time; ambient sound only if supported. No background music or added subtitles. No clones, outfit changes, morphing between shots or unjustified relocation of set elements.",
+      "file": "en/23-multishot-smartphone.md"
+    }
+  }
+]
