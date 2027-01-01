@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "framework_version": "1.0.0",
+  "name": "ToonMotion Series Production Framework",
+  "languages": [
+    "en",
+    "fr"
+  ],
+  "modules": [
+    {
+      "id": "series-bible",
+      "title": {
+        "en": "Creating an AI series bible",
+        "fr": "Créer une bible de série IA"
+      },
+      "path": {
+        "en": "en/series-bible.md",
+        "fr": "fr/series-bible.md"
+      }
+    },
+    {
+      "id": "character-design",
+      "title": {
+        "en": "AI character design and reference sheets",
+        "fr": "Design de personnages IA et planches de référence"
+      },
+      "path": {
+        "en": "en/character-design.md",
+        "fr": "fr/character-design.md"
+      }
+    },
+    {
+      "id": "character-consistency",
+      "title": {
+        "en": "How to maintain AI character consistency",
+        "fr": "Maintenir la cohérence des personnages IA"
+      },
+      "path": {
+        "en": "en/character-consistency.md",
+        "fr": "fr/character-consistency.md"
+      }
+    },
+    {
+      "id": "world-building",
+      "title": {
+        "en": "World building and environment continuity",
+        "fr": "Construire les décors et leur continuité"
+      },
+      "path": {
+        "en": "en/world-building.md",
+        "fr": "fr/world-building.md"
+      }
+    },
+    {
+      "id": "episode-writing",
+      "title": {
+        "en": "Writing episodes for AI series",
+        "fr": "Écrire des épisodes pour une série IA"
+      },
+      "path": {
+        "en": "en/episode-writing.md",
+        "fr": "fr/episode-writing.md"
+      }
+    },
+    {
+      "id": "multishot-framework",
+      "title": {
+        "en": "AI video multishot prompting framework",
+        "fr": "Framework de prompts vidéo multishot"
+      },
+      "path": {
+        "en": "en/multishot-framework.md",
+        "fr": "fr/multishot-framework.md"
+      }
+    },
+    {
+      "id": "camera-direction",
+      "title": {
+        "en": "Cinematic camera direction for AI video",
+        "fr": "Direction caméra cinématographique pour la vidéo IA"
+      },
+      "path": {
+        "en": "en/camera-direction.md",
+        "fr": "fr/camera-direction.md"
+      }
+    },
+    {
+      "id": "dialogue-framework",
+      "title": {
+        "en": "AI dialogue and voice continuity",
+        "fr": "Dialogues IA et continuité des voix"
+      },
+      "path": {
+        "en": "en/dialogue-framework.md",
+        "fr": "fr/dialogue-framework.md"
+      }
+    },
+    {
+      "id": "engine-selection",
+      "title": {
+        "en": "Choosing an AI video generation engine",
+        "fr": "Choisir un moteur de génération vidéo IA"
+      },
+      "path": {
+        "en": "en/engine-selection.md",
+        "fr": "fr/engine-selection.md"
+      }
+    },
+    {
+      "id": "production-pipeline",
+      "title": {
+        "en": "End-to-end AI series production workflow",
+        "fr": "Pipeline complet de production de séries IA"
+      },
+      "path": {
+        "en": "en/production-pipeline.md",
+        "fr": "fr/production-pipeline.md"
+      }
+    }
+  ]
+}
